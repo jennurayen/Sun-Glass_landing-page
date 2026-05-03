@@ -1,0 +1,57 @@
+/* ══════════ TESTIMONIAL ══════════ */
+#testimonial {
+  padding: 8rem 6%;
+  text-align: center;
+}
+.testi-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.testi-inner .sec-label {
+  margin-bottom: 3rem;
+  display: block;
+}
+.testi-quote {
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-style: italic;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 2.5rem;
+}
+.testi-author {
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.testi-author::before,
+.testi-author::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+}
+.testi-dots {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+.tdot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  cursor: none;
+  transition: background 0.3s;
+}
+.tdot.active {
+  background: var(--gold);
+  width: 20px;
+  border-radius: 3px;
+}

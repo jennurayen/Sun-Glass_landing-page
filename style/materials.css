@@ -1,0 +1,64 @@
+/* ══════════ MATERIALS ══════════ */
+#materials {
+  padding: 6rem 6%;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(201, 169, 110, 0.04),
+    transparent
+  );
+}
+.mat-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.mat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin-top: 4rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.mat-item {
+  padding: 3rem 2rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+  transition: background 0.4s;
+}
+.mat-item:last-child {
+  border-right: none;
+}
+.mat-item:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+.mat-item::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  transform: scaleX(0);
+  transition: transform 0.4s;
+}
+.mat-item:hover::after {
+  transform: scaleX(1);
+}
+.mat-icon {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.7;
+}
+.mat-item h3 {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 0.6rem;
+}
+.mat-item p {
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.8;
+}

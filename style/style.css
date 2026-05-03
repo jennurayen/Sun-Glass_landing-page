@@ -1,0 +1,31 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --ink: #0a0a0a;
+  --ivory: #f5f0ea;
+  --sand: #e8dfd3;
+  --gold: #c9a96e;
+  --gold2: #e8c97a;
+  --white: #ffffff;
+  --muted: #888;
+  --glass: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.1);
+  --serif: "Georgia", serif;
+  --sans: "Helvetica Neue", "Arial", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+body {
+  background: var(--ink);
+  color: var(--white);
+  font-family: var(--sans);
+  overflow-x: hidden;
+  cursor: none;
+}

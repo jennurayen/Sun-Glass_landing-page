@@ -1,0 +1,97 @@
+/* ══════════ CTA ══════════ */
+#cta-sec {
+  padding: 10rem 6%;
+  position: relative;
+  overflow: hidden;
+}
+.cta-bg-img {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #0d0b08, #0a0a0a);
+  z-index: 0;
+}
+.cta-bg-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 80%,
+    rgba(201, 169, 110, 0.1),
+    transparent 60%
+  );
+}
+.cta-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+#cta-sec .sec-label {
+  display: block;
+  margin-bottom: 1.5rem;
+}
+#cta-sec h2 {
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+#cta-sec p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 3.5rem;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.cta-form {
+  display: flex;
+  gap: 0;
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.cta-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 0.9rem 1.4rem;
+  color: #fff;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  outline: none;
+}
+.cta-form input::placeholder {
+  color: rgba(255, 255, 255, 0.2);
+}
+.cta-form button {
+  background: var(--gold);
+  color: var(--ink);
+  border: none;
+  padding: 0.9rem 1.6rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  cursor: none;
+  transition: background 0.3s;
+}
+.cta-form button:hover {
+  background: var(--gold2);
+}
+.cta-note {
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.2);
+}
+#ctaMsg {
+  font-size: 0.78rem;
+  color: var(--gold);
+  margin-top: 1rem;
+  height: 1.2em;
+  transition: opacity 0.4s;
+}
